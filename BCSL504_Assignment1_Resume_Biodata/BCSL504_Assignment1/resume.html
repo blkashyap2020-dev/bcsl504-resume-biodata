@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Resume | B L Kashyapananda</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container navbar">
+      <a href="index.html" class="brand">
+        <span class="brand-badge">BK</span>
+        <span>B L Kashyapananda</span>
+      </a>
+      <div class="nav-right">
+        <ul class="nav-links" id="navLinks">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="resume.html">Resume</a></li>
+          <li><a href="biodata.html">Bio-data</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+        <button class="icon-btn" id="themeToggle" type="button" aria-label="Switch to dark mode">🌙</button>
+        <button class="icon-btn menu-toggle" id="menuToggle" type="button" aria-label="Toggle navigation">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <div class="container">
+      <section class="page-banner no-print reveal">
+        <div>
+          <h1>Curriculum Vitae / Resume</h1>
+          <p>Filter technical skills by category or print directly as a clean A4 PDF.</p>
+        </div>
+        <div class="hero-actions">
+          <button class="btn btn-primary" id="printBtn" type="button">🖨 Print / Save PDF</button>
+          <a href="biodata.html" class="btn btn-outline">View Bio-data →</a>
+        </div>
+      </section>
+
+      <article class="sheet reveal">
+        <div class="resume-top">
+          <div>
+            <h2>B L Kashyapananda</h2>
+            <p class="resume-role">B.E. Computer Science &amp; Engineering Undergraduate</p>
+            <p style="font-size: 0.9rem; color: var(--text-muted); margin-top: 4px;">Bangalore, India</p>
+          </div>
+          <ul class="resume-contact-list">
+            <li><strong>Email:</strong> <a href="mailto:blkashyap2020@gmail.com">blkashyap2020@gmail.com</a></li>
+            <li><strong>Phone:</strong> <a href="tel:+919019920483">+91 90199 20483</a></li>
+            <li><strong>LinkedIn:</strong> <a href="https://www.linkedin.com/in/b-l-kashyapananda-a46647310" target="_blank" rel="noopener noreferrer">linkedin.com/in/b-l-kashyapananda-a46647310</a></li>
+            <li><strong>USN:</strong> 4PM24CS021</li>
+          </ul>
+        </div>
+
+        <section class="resume-block">
+          <h3 class="resume-block-title">Professional Summary</h3>
+          <p style="font-size: 0.94rem; color: var(--text-muted);">
+            Third-year Computer Science and Engineering undergraduate at PES Institute of Technology
+            and Management, Shivamogga, with strong foundations in Data Structures &amp; Algorithms,
+            Python, C/C++, and full-stack web development. Certified in Design and Analysis of
+            Algorithms (NPTEL) and Python programming (Infosys Springboard), with hands-on experience
+            building responsive web applications and shipping projects using modern AI-assisted development tools.
+          </p>
+        </section>
+
+        <section class="resume-block" id="projects">
+          <h3 class="resume-block-title">Projects</h3>
+          <div class="timeline-item">
+            <div class="timeline-head">
+              <h4>CampusConnect — College Lost &amp; Found Portal</h4>
+              <span class="timeline-date">Nov 2026 – Dec 2026</span>
+            </div>
+            <p style="font-size: 0.87rem; color: var(--accent); margin-bottom: 6px;">
+              React &bull; Vite &bull; Node.js &bull; Express.js &bull; PostgreSQL &bull; Neon &bull; JWT &bull; bcrypt
+            </p>
+            <ul class="bullet-list">
+              <li>Built a college-focused platform to help students report lost and found items and browse submitted listings.</li>
+              <li>Developed student and administrator workflows, including protected access and administrative management features.</li>
+              <li>Connected the frontend to backend APIs and a PostgreSQL database for application data management.</li>
+              <li>Worked on authentication and access control using JWT and bcrypt, with separate student and administrator roles.</li>
+              <li>Live: <a href="https://campusconnect-3g5s.onrender.com/" target="_blank" rel="noopener noreferrer">campusconnect-3g5s.onrender.com</a></li>
+            </ul>
+          </div>
+
+          <div class="timeline-item">
+            <div class="timeline-head">
+              <h4>SmartCampus — AI Study Planner &amp; Task Tracker</h4>
+              <span class="timeline-date">Full-Stack Web Project</span>
+            </div>
+            <p style="font-size: 0.87rem; color: var(--accent); margin-bottom: 6px;">
+              React (Vite) &bull; Node.js &bull; Express.js &bull; PostgreSQL &bull; REST API
+            </p>
+            <ul class="bullet-list">
+              <li>Built a full-stack academic task and exam-schedule tracker with JWT authentication, subject-wise progress analytics, and automated deadline reminders.</li>
+              <li>Designed a normalized PostgreSQL schema with indexed queries and clean RESTful endpoints for fast filtering across courses and semesters.</li>
+            </ul>
+          </div>
+
+          <div class="timeline-item">
+            <div class="timeline-head">
+              <h4>Ira Interiors — Multi-Page Interior Design Studio Website</h4>
+              <span class="timeline-date">Web Development Project</span>
+            </div>
+            <p style="font-size: 0.87rem; color: var(--accent); margin-bottom: 6px;">
+              HTML5 &bull; CSS3 &bull; JavaScript (vanilla) &bull; Cloudflare Workers
+            </p>
+            <ul class="bullet-list">
+              <li>Built and deployed a fully responsive 6-page site with scroll-based reveal animations, animated statistics counters, and an interactive portfolio lightbox with category filtering (Intersection Observer API).</li>
+              <li>Built client-side form validation with async error handling, integrated the Web3Forms API, configured per-page SEO meta tags, and deployed to Cloudflare Workers.</li>
+            </ul>
+          </div>
+        </section>
+
+        <section class="resume-block">
+          <h3 class="resume-block-title">Technical Skills</h3>
+          <div class="filter-bar no-print" role="group" aria-label="Filter skills by category">
+            <button class="filter-btn active" type="button" data-filter="all">All Skills</button>
+            <button class="filter-btn" type="button" data-filter="languages">Languages</button>
+            <button class="filter-btn" type="button" data-filter="web">Web &amp; Frameworks</button>
+            <button class="filter-btn" type="button" data-filter="tools">Databases, Auth &amp; Tools</button>
+            <button class="filter-btn" type="button" data-filter="ai">AI &amp; Core CS</button>
+          </div>
+          <div class="tag-list">
+            <span class="tag skill-tag" data-category="languages">Python</span>
+            <span class="tag skill-tag" data-category="languages">C</span>
+            <span class="tag skill-tag" data-category="languages">C++</span>
+            <span class="tag skill-tag" data-category="languages">Java</span>
+            <span class="tag skill-tag" data-category="languages">JavaScript</span>
+            <span class="tag skill-tag" data-category="languages">SQL</span>
+            <span class="tag skill-tag" data-category="languages">HTML5</span>
+            <span class="tag skill-tag" data-category="languages">CSS3</span>
+
+            <span class="tag skill-tag" data-category="web">jQuery</span>
+            <span class="tag skill-tag" data-category="web">React</span>
+            <span class="tag skill-tag" data-category="web">Vite</span>
+            <span class="tag skill-tag" data-category="web">Express.js</span>
+            <span class="tag skill-tag" data-category="web">Node.js</span>
+            <span class="tag skill-tag" data-category="web">REST APIs</span>
+            <span class="tag skill-tag" data-category="web">Responsive Web Design</span>
+
+            <span class="tag skill-tag" data-category="tools">PostgreSQL (Neon)</span>
+            <span class="tag skill-tag" data-category="tools">JWT</span>
+            <span class="tag skill-tag" data-category="tools">bcrypt</span>
+            <span class="tag skill-tag" data-category="tools">Git / GitHub</span>
+            <span class="tag skill-tag" data-category="tools">Terminal / CLI</span>
+            <span class="tag skill-tag" data-category="tools">Linux</span>
+            <span class="tag skill-tag" data-category="tools">Cloudflare Workers</span>
+            <span class="tag skill-tag" data-category="tools">Render</span>
+
+            <span class="tag skill-tag" data-category="ai">Cursor</span>
+            <span class="tag skill-tag" data-category="ai">Claude Code</span>
+            <span class="tag skill-tag" data-category="ai">GitHub Copilot</span>
+            <span class="tag skill-tag" data-category="ai">LLM API Integration</span>
+            <span class="tag skill-tag" data-category="ai">Data Structures &amp; Algorithms</span>
+            <span class="tag skill-tag" data-category="ai">OOP</span>
+            <span class="tag skill-tag" data-category="ai">DBMS</span>
+            <span class="tag skill-tag" data-category="ai">Operating Systems</span>
+          </div>
+        </section>
+
+        <section class="resume-block">
+          <h3 class="resume-block-title">Certifications</h3>
+          <ul class="bullet-list">
+            <li><strong>Design and Analysis of Algorithms</strong> — NPTEL (8-week online certification course, 2026)</li>
+            <li><strong>Programming Fundamentals using Python (Parts 1 &amp; 2)</strong> — Infosys Springboard (Jan 2025)</li>
+            <li><strong>Basics of Python</strong> — Infosys Springboard (Nov 2024)</li>
+          </ul>
+        </section>
+
+        <section class="resume-block">
+          <h3 class="resume-block-title">Education</h3>
+          <div class="timeline-item">
+            <div class="timeline-head">
+              <h4>B.E. Computer Science and Engineering, PES Institute of Technology and Management (VTU), Shivamogga</h4>
+              <span class="timeline-date">2024 – 2028</span>
+            </div>
+            <p style="font-size: 0.9rem; color: var(--text-muted); margin-top: 2px;">
+              <strong>USN:</strong> 4PM24CS021 &bull; <strong>Semester:</strong> 5th Semester (Pursuing)
+            </p>
+            <p style="font-size: 0.89rem; color: var(--text-muted); margin-top: 4px;">
+              <strong>Relevant Coursework:</strong> Data Structures &amp; Algorithms, OOP with Java,
+              Digital Design &amp; Computer Organization, DBMS, Operating Systems
+            </p>
+          </div>
+        </section>
+      </article>
+    </div>
+  </main>
+
+  <button id="backToTop" type="button" aria-label="Back to top">↑</button>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>© 2026 B L Kashyapananda (4PM24CS021)</span>
+      <span>BCSL504 Web Technology Lab • PESITM, Shivamogga</span>
+    </div>
+  </footer>
+
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js" integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo=" crossorigin="anonymous"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>
